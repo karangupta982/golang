@@ -15,3 +15,5 @@
 - Go concurrency PREP: https://chatgpt.com/share/6ae4a45d-b4b0-83ee-a32e-1008b6e5adc7
 
 - Project Clarity: https://chatgpt.com/share/6ae6fa1f-2768-83ee-8836-8cc56b672395
+
+- Platform interview questions: https://supraj.dev/interview-prep/
